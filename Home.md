@@ -1,6 +1,6 @@
 # Welcome to the MonaServer wiki!
 
-Here you will find all information about what you can do with MonaServer.
+[Complete documentation of MonaServer](http://www.monaserver.ovh/manual.html)
 
 ## Screen sharing/Capture the screen
 
